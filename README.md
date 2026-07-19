@@ -45,6 +45,6 @@ Screenshots of the project are included in this repository.
 ## Author
 **Sravanthi Pulipati**
 
-B.Tech CSE (AI & ML)
+B.Tech CSE 
 
 GitHub: https://github.com/sravanthipulipati
